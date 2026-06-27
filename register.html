@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register page</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <div class="container">
+        <div class="form-box">
+            <h2>Student Registration</h2>
+
+            <label>Student Name</label>
+            <input type="text" id="fullname" placeholder="Enter your name...">
+            <label>Father's Name</label>
+            <input type="text" id="fathername" placeholder="Enter your Father's name...">
+            <label>Date of Birth</label>
+            <input type="date" id="dob">
+            <label>Gender</label>
+
+            <select id="gender">
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            <label>Mobile No.</label>
+            <input type="text" id="mobile" placeholder="Ex:9876543210">
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Ex:abc@gmail.com">
+
+            <label>City</label>
+            <input type="text" id="city" placeholder="Ex:Patna">
+            <label>State</label>
+            <input type="text" id="state" placeholder="Ex:Bihar">
+
+            <label>Course</label>
+            <select id="course">
+                <option value="">Select course</option>
+                <option>BBA</option>
+                <option>BCA</option>
+                <option>B.Com</option>
+                <option>B.A.</option>
+            </select>
+
+            <label>User Name</label>
+            <input type="text" id="username" placeholder="Enter Username...">
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter Password...">
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+            <button type="button" id="registerBtn">Register</button>
+
+            <p>Already have an account?
+                <a href="index.html">Login Here</a>
+            </p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
